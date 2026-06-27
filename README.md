@@ -1,1 +1,1 @@
-# ambalpady-ganeshotsava
+# ambalpady-balaganeshotsava
